@@ -1,0 +1,11 @@
+{
+  "name": "zephyr-ai-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild index.tsx --bundle --outfile=dist/index.js --define:process.env.API_KEY=\\\"$API_KEY\\\" --loader:.tsx=tsx"
+  },
+  "dependencies": {
+    "esbuild": "^0.20.2"
+  }
+}
